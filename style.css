@@ -65,7 +65,7 @@ nav .contact {
   max-width: 1500px;
   margin: 62px auto 0;
   display: grid;
-  grid-template-columns: 1.10fr 0.82fr 1.0fr;
+  grid-template-columns: 1.0fr 0.82fr 1.0fr;
   grid-template-areas:
     "life life daily"
     "study travel other";
