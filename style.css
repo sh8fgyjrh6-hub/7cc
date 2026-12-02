@@ -31,7 +31,7 @@ body {
 
 .sub-brand {
   margin-left: 95%;
-  margin-top: 10px;
+  margin-top: 8px;
   font-size: clamp(12px, 2.2vw, 30px);
   line-height: 1;
   font-weight: 700;
