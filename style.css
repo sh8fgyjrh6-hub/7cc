@@ -31,7 +31,7 @@ body {
 
 .sub-brand {
   margin-left: 95%;
-  margin-top: 10px;
+  margin-top: 5px;
   font-size: clamp(18px, 2.2vw, 32px);
   line-height: 1;
   font-weight: 700;
@@ -65,7 +65,7 @@ nav .contact {
   max-width: 1500px;
   margin: 62px auto 0;
   display: grid;
-  grid-template-columns: 1.15fr 0.82fr 1.2fr;
+  grid-template-columns: 1.15fr 0.82fr 1.0fr;
   grid-template-areas:
     "life life daily"
     "study travel other";
