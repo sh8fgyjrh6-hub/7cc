@@ -209,17 +209,17 @@ nav .contact {
     width: 88vw;
     margin-top: 90px;
   }
-}
 .photo-wall {
     display: flex;
     flex-wrap: wrap;
-    justify-content: center;
-    gap: 70px 55px;
-    padding: 60px 30px 100px;
+    justify-content: space-around;
+    align-items: flex-start;
+    gap: 90px 70px;
+    padding: 60px 60px 120px;
     background: #f7f2e9;
 }
 
-.photo-card {
+  .photo-card {
     position: relative;
     width: 220px;
     padding: 12px 12px 25px;
@@ -263,7 +263,14 @@ nav .contact {
 .card5 {
     transform: rotate(-4deg);
 }
-
+  
+.card6 {
+    transform: rotate(4deg);
+}
+  
+.card7 {
+    transform: rotate(5deg);
+}  
 /* 鼠标放上去 */
 .photo-card:hover {
     transform: rotate(0deg) translateY(-8px);
