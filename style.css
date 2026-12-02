@@ -210,3 +210,62 @@ nav .contact {
     margin-top: 90px;
   }
 }
+.photo-wall {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 70px 55px;
+    padding: 60px 30px 100px;
+    background: #f7f2e9;
+}
+
+.photo-card {
+    position: relative;
+    width: 220px;
+    padding: 12px 12px 25px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+    box-sizing: border-box;
+}
+
+.photo-card img {
+    width: 100% !important;
+    height: 190px;
+    object-fit: cover;
+    display: block;
+}
+
+.photo-card p {
+    margin: 15px 5px 0;
+    font-size: 13px;
+    line-height: 1.6;
+    color: #333;
+}
+
+/* 每张照片稍微歪一点 */
+.card1 {
+    transform: rotate(-6deg);
+}
+
+.card2 {
+    transform: rotate(4deg);
+}
+
+.card3 {
+    transform: rotate(-3deg);
+}
+
+.card4 {
+    transform: rotate(5deg);
+}
+
+.card5 {
+    transform: rotate(-4deg);
+}
+
+/* 鼠标放上去 */
+.photo-card:hover {
+    transform: rotate(0deg) translateY(-8px);
+    transition: 0.3s;
+}
