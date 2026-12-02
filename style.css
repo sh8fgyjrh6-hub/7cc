@@ -67,8 +67,8 @@ nav .contact {
   display: grid;
   grid-template-columns: 1.15fr 0.82fr 0.9fr;
   grid-template-areas:
-    "life life mystar"
-    "🐽 travel wool";
+    "life life daily"
+    "study travel other";
   gap: 58px 42px;
   align-items: start;
 }
