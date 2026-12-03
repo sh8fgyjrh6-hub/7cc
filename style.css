@@ -18,22 +18,22 @@ body {
   display: flex;
   justify-content: space-between;
   align-items: flex-start;
-  padding: 58px 7vw 0;
+  padding: 48px 7vw 0;
 }
 
 .brand h1 {
   margin: 0;
-  font-size: clamp(40px, 7vw, 96px);
+  font-size: clamp(35px, 5.5vw, 78px);
   line-height: 0.9;
   font-weight: 600;
-  letter-spacing: -0.055em;
+  letter-spacing: -0.045em;
 }
 
 nav {
   display: flex;
   gap: 34px;
   align-items: flex-start;
-  padding-top: 9px;
+  padding-top: 25px;
 }
 
 nav a {
