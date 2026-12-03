@@ -277,13 +277,17 @@ nav .contact {
 }
   .footer-title {
     font-size: 14px;
-    margin-bottom: 5px;
+    margin: 0 0 2px 0;
+    padding: 0;
     letter-spacing: 1px;
+    line-height: 1.2;
 }
   .page-buttons {
     display: flex;
     justify-content: center;
     gap: 35px;
+    margin-top: 0;
+    padding: 0;
 }
   .page-buttons a {
     color: #111; 
