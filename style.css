@@ -271,8 +271,8 @@ nav .contact {
   .bottom-text {
     text-align: center;
     margin-top: 40px;
-    padding-top: 25px;
     padding-bottom: 40px;
+    transform: translateY(50px);
 }
   .footer-title {
     font-size: 14px;
