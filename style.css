@@ -33,7 +33,7 @@ nav {
   display: flex;
   gap: 34px;
   align-items: flex-start;
-  padding-top: 15px;
+  padding-top: 12px;
 }
 
 nav a {
