@@ -272,13 +272,23 @@ nav .contact {
     text-align: center;
     margin-top: 80px;
     padding-bottom: 40px;
+}
+  .footer-totle {
     font-size: 14px;
-    line-height: 1.5;
+    margin-bottom: 18px;
+    letter-spacing: 1px;
 }
-
-.bottom-text a {
-    display: block;
-    color: black;
+  .page-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+}
+  .page-buttons a {
+    color: #111; 
     text-decoration: none;
-    margin-top: 5px;
+    font-size: 13px;
+    transition: 0.3s;
 }
+  .page-buttons a:hover {
+     opacity: 0.5;
+}    
