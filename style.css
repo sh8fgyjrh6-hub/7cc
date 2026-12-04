@@ -264,8 +264,8 @@ nav .contact {
     justify-content: flex-start;
     gap: 35px;
     margin-top: 0;
-    padding: 0 0 0 0px;
-    transform: translateX(-15px);
+    padding: 0;
+    
 }
   .page-buttons a {
     color: #111; 
