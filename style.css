@@ -275,3 +275,25 @@ nav .contact {
   .page-buttons a:hover {
      opacity: 0.5;
 }    
+/* 明信片整体排版 */
+.photo-wall {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 45px 35px;
+    padding: 45px 20px 80px;
+    width: 100%;
+    box-sizing: border-box;
+}
+
+/* 明信片样式 */
+.photo-card {
+    position: relative;
+    width: 220px;
+    padding: 12px 12px 25px;
+    background: #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.12);
+    text-align: center;
+    box-sizing: border-box;
+}
