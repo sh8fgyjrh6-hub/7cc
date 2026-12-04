@@ -153,64 +153,125 @@ nav .contact {
 
 /* 手机 */
 @media (max-width: 760px) {
+
+  /* 顶部标题和导航 */
   .site-header {
-    padding: 30px 6vw 0;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 6px;
+    padding: 30px 4vw 0;
+  }
+
+  .brand {
+    flex-shrink: 1;
+    min-width: 0;
   }
 
   .brand h1 {
-    font-size: 48px;
-  }
-
-  .sub-brand {
-    margin-left: 43%;
-    font-size: 18px;
+    font-size: clamp(30px, 9vw, 38px);
+    white-space: nowrap;
+    margin: 0;
   }
 
   nav {
-    gap: 14px;
+    display: flex;
+    flex-wrap: nowrap;
+    align-items: center;
+    gap: 8px;
+    flex-shrink: 0;
   }
 
   nav a {
-    font-size: 12px;
+    font-size: 9px;
+    white-space: nowrap;
   }
 
+  /* 手机端错落图片排版 */
   .gallery {
-    width: 88vw;
-    margin-top: 45px;
+    width: 92vw;
+    margin: 55px auto 0;
     display: grid;
-    grid-template-columns: 1fr 1fr;
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     grid-template-areas:
-      "life life"
-      "daily daily"
-      "study travel"
-      "other other";
-    gap: 35px 18px;
+      "life life life life mystar mystar"
+      "pig pig travel travel wool wool";
+    gap: 35px 10px;
+    align-items: start;
   }
 
-  .daily,
-  .other {
-    margin-top: 0;
+  /* 每张图片的位置 */
+  .gallery > .card.life {
+    grid-area: life;
   }
 
-  .card span {
-    font-size: 14px;
+  .gallery > .card.mystar {
+    grid-area: mystar;
   }
 
+  .gallery > .card:nth-child(3) {
+    grid-area: pig;
+  }
+
+  .gallery > .card.travel {
+    grid-area: travel;
+  }
+
+  .gallery > .card.wool {
+    grid-area: wool;
+  }
+
+  /* 图片卡片 */
+  .gallery .card {
+    display: block;
+    width: 100%;
+    min-width: 0;
+    margin: 0;
+    padding: 0;
+    background: transparent;
+    box-shadow: none;
+    text-align: left;
+    transform: none;
+  }
+
+  .gallery .card img {
+    display: block;
+    width: 100%;
+    height: auto;
+    object-fit: cover;
+  }
+
+  /* 第一排：横图 + 竖图 */
+  .gallery > .card.life img {
+    aspect-ratio: 3 / 2;
+  }
+
+  .gallery > .card.mystar img {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* 第二排：三张竖向图片 */
+  .gallery > .card:nth-child(3) img,
+  .gallery > .card.travel img,
+  .gallery > .card.wool img {
+    aspect-ratio: 3 / 4;
+  }
+
+  /* 图片下方文字 */
+  .gallery .card span {
+    display: block;
+    margin-top: 8px;
+    font-size: 11px;
+    line-height: 1.4;
+  }
+
+  /* ABOUT 内容 */
   .about {
-    width: 88vw;
-    margin-top: 90px;
+    width: 92vw;
+    margin: 80px auto 0;
   }
-} 
-  
-.photo-wall {
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    gap: 70px 55px;
-    padding: 60px 30px 100px;
-    background: #f7f2e9;
 }
-
+  
   .photo-card {
     position: relative;
     width: 220px;
